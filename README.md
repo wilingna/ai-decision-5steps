@@ -6,17 +6,15 @@
 
 Ask AI "should I do this?" and you get a confident, balanced, useless answer. Ask what happens on each path, and you can see what each one costs.
 
-This skill walks you through five steps:
+One conversation, five steps:
 
-| Step | Tool | You get |
-|---|---|---|
-| 1. Facts | Perplexity | Claims with sources |
-| 2. Structure | Claude | What you know, and what you're missing |
-| 3. Paths | GPT | Three futures, played out |
-| 4. System | GPT → Notion | A record you can revisit |
-| 5. Story | GPT → Gamma | A deck that gets a yes or a no |
+1. **Ask the right question.** What you really want, and what you can't accept.
+2. **Separate facts from guesses.** If the numbers don't add up, stop there.
+3. **Walk every path.** Including "change nothing". That one has a price too.
+4. **Find the one thing that matters.** If its answer changes, so does your choice. Go check it first.
+5. **Leave a record.** Six months later, you can see why you chose what you chose.
 
-It won't tell you what to do. That part is yours.
+It won't score your options, and it won't choose for you. That part is yours.
 
 ## Install
 
@@ -32,15 +30,19 @@ https://github.com/wilingna/ai-decision-5steps
 
 > Run the 5-step decision framework on: should I leave my job to build this?
 
-Claude does step 2 itself. For the others, it writes the prompt and you run it in the right tool. The skill is written in Chinese.
+A few months later, come back with your record:
+
+> Help me review this decision.
+
+It answers in your language.
 
 ## See one, start to finish
 
-A software business loses ¥18M a year, and growth has dropped from 18% to 2%. [Shut it down?](references/demo-case.md)
+A software business makes ¥93M a year and still loses money. Shut it down? [The first finding: the loss doesn't add up.](references/demo-case.md) (in Chinese)
 
 ## When not to use it
 
-Lunch.
+Anything you can undo. Just try it.
 
 ---
 
