@@ -49,7 +49,3 @@ Anything you can undo. Just try it.
 ## License
 
 MIT
-
----
-
-Built by [Wiling](https://github.com/wilingna)

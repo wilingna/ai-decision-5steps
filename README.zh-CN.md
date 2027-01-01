@@ -47,7 +47,3 @@ https://github.com/wilingna/ai-decision-5steps
 ## License
 
 MIT
-
----
-
-作者：[会灵那](https://github.com/wilingna)
